@@ -478,13 +478,13 @@ f.DungeonMapToPortal = {
         -- [] = {}, -- Violet Hold?
         
         -- Battle for Azeroth
-        [244] = {424187, 467553}, -- Atal'Dazar
+        [244] = {424187, 1286831, 467553}, -- Atal'Dazar
         [245] = {410071, 445418}, -- Freehold
         [246] = {0}, -- Tol Dagor
-        [247] = {467553, 424187}, -- The MOTHERLODE!! (Alliance)
+        [247] = {467553, 424187, 1286831}, -- The MOTHERLODE!! (Alliance)
         [248] = {424167}, -- Waycrest Manor
-        [249] = {0}, -- Kings' Rest
-        [250] = {0}, -- Temple of Sethraliss
+        [249] = {1286831, 424187, 467553}, -- Kings' Rest
+        [250] = {1286828}, -- Temple of Sethraliss
         [251] = {410074}, -- The Underrot
         [252] = {0}, -- Shrine of the Storm
         [353] = {445418, 410071}, -- Siege of Boralus (Alliance)
@@ -530,8 +530,14 @@ f.DungeonMapToPortal = {
 		--Midnight
 		[557] = {1254400}, -- Windrunner Spire
 		[558] = {1254572}, -- Magisters' Terrace
-		[559] = {1254563}, --Nexus-Point Xenas
-		[560] = {1254559}, -- Maisara Caverns
+		[559] = {1254563,1286804}, --Nexus-Point Xenas
+		[560] = {1254559, 1286807}, -- Maisara Caverns
+		[584] = {1286801}, --The Blind Vale
+		[585] = {1286804,1254563}, --Voidscar Arena
+		[586] = {1286807, 1254559}, --Den of Nalorakk
+		[587] = {1286809}, --Murder Row
+		[588] = {1286812, 1254559}, --Alter of Fangs
+
 
 	}
 
@@ -541,5 +547,6 @@ f.DungeonMapToPortal = {
 		f.DungeonMapToPortal[245] = {410071, 464256} -- Freehold (Different Siege Number)
 		f.DungeonMapToPortal[247] = {467555, 424187} -- MOTHERLODE
 		f.DungeonMapToPortal[244] = {424187, 467555} -- Atal'Dazar (Different MOTHERLODE Number)
+		f.DungeonMapToPortal[249] = {1286831, 424187, 467555} -- Kings Rest (Different MOTHERLODE Number)
 	end
 
