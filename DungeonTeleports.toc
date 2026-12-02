@@ -1,5 +1,5 @@
-## Interface: 120100
-## Version: 1.4
+## Interface: 120107
+## Version: 1.4.1
 ## IconTexture: Interface\AddOns\DungeonTeleports\icon.blp
 ## Title: Dungeon Teleports
 ## Notes: Add clickable dungeon teleports to Mythic+ Dungeons tab
